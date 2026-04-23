@@ -1,6 +1,6 @@
 # 👋 About Me
 
-Hello, I'm Geoffrey Kiuna — a Cybersecurity Enthusiast and Software Developer based in Nairobi, Kenya.  
+Hello, I'm Geoffrey Kiuna a Cybersecurity Enthusiast and Security Compliance specialist based in Nairobi, Kenya.  
 I specialize in network security, penetration testing, and developing secure software solutions.  
 I’m passionate about identifying vulnerabilities, safeguarding digital assets, and helping businesses stay resilient in today’s threat landscape.  
 
